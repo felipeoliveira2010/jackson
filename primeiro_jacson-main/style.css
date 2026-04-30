@@ -1,0 +1,11 @@
+.card{
+    width: 500px;
+    height: 800px;
+    border: 2px red solid;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+.card img{
+    width: 400px;
+}
